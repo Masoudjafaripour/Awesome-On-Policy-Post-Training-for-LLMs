@@ -196,6 +196,9 @@ Reinforcement Learning from Verifiable Rewards.
 * DeepSeek-R1 (2025)
   https://arxiv.org/abs/2501.12948
 
+* Interleaved Reasoning for Large Language Models via Reinforcement Learning (2025)
+  https://arxiv.org/abs/2505.19640
+
 ---
 
 ## Online Preference Learning
